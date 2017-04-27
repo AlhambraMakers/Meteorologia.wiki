@@ -1,0 +1,1 @@
+Aquí tendremos que proponer como hacer una carcasa estanca, como alimentarla (desde enchufe a baterías y placas solares) y como comunicarlas (cableado / WIFI / Bluetooth / Radio).
