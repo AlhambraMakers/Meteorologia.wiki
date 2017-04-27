@@ -4,3 +4,4 @@
 + [Infraestructura de Datos](Infraestructura-de-Datos)
 + [Tecnologías y cacharrines que podemos usar](Tecnologías-y-cacharrines-que-podemos-usar)
 + [Carcasa, Alimentación, Comunicación de los cacharros](Carcasa,-Alimentación,-Comunicación-de-los-cacharros)
++ [Otros proyectos libres existentes en los que inspirarse](Otros-proyectos-libres-existentes-en-los-que-inspirarse)
