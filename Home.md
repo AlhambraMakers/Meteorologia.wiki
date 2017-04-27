@@ -1,1 +1,12 @@
-Welcome to the Meteorologia wiki!
+![Logo Alhambra Makers](https://avatars3.githubusercontent.com/u/27811355?v=3&s=150  "Logo Alhambra Makers")
+
+Este proyecto (aun en fase de tormenta de ideas) pretende crear una estación de medición de variables meteorológicas (presión, temperatura, humedad, lluvia...), de calidad del aire (partículas, gases...) y astronómicas (calidad del cielo nocturno, movimiento de estrellas / planetas, detección de meteoros).
+
+La idea fundamental no es solo hacer una estación que permita recopilar estos datos (que de estas ya hay muchas libres en Internet), sino en crear un auténtico proyecto de ciencia ciudadana que permita monitorizar estas variables y fenómenos.
+
+Esta Wiki por ahora es una recopilación de ideas / información sin mucha estructura que se irá perfeccionando poco a poco.
+
+Índice de Contenidos
+---
+
++ [¿Qué podemos monitorizar?](¿Qué-podemos-monitorizar%3F)
