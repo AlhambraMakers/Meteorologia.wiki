@@ -9,3 +9,21 @@ El presente proyecto no tiene como fin último el crear un multi sensor, sino cr
 + Haciendo tareas de divulgación relacionadas con el proyecto (creación de materiales didácticos, dando charlas al respecto, haciendo entrevistas en los medios, montando stands en la noche de los investigadores...)
 + Consiguiendo financiación
 + ...
+
+Posibles claros interesados
+---
+
++ Makers
++ Profesores de secundaria
++ Profesores de primaria
++ Encargados de instituciones como bibliotecas
++ Asociaciones de astronomía
+
+
+
+Posibles vías de financiación
+---
+
++ Colegios / Institutos: AMPAs y demás
++ Junta de Andalucía: Todos los años sacan una convocatoria para actividades de divulgación de la ciencia, etc.
++ Empresas
