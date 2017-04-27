@@ -9,8 +9,3 @@ Este proyecto (aun en fase de tormenta de ideas) pretende crear una estación de
 La idea fundamental no es solo hacer una estación que permita recopilar estos datos (que de estas ya hay muchas libres en Internet), sino en crear un auténtico proyecto de ciencia ciudadana que permita monitorizar estas variables y fenómenos.
 
 Esta Wiki por ahora es una recopilación de ideas / información sin mucha estructura que se irá perfeccionando poco a poco.
-
-Índice de Contenidos
----
-
-+ [¿Qué podemos monitorizar?](¿Qué-podemos-monitorizar%3F)
