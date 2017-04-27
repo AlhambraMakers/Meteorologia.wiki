@@ -6,4 +6,7 @@ La idea fundamental no es solo hacer una estación que permita recopilar estos d
 
 Esta Wiki por ahora es una recopilación de ideas / información sin mucha estructura que se irá perfeccionando poco a poco.
 
+Índice de Contenidos
+---
 
+[¿Qué podemos monitorizar?](¿Qué-podemos-monitorizar%3F)
