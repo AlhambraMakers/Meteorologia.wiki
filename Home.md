@@ -1,4 +1,4 @@
-Estación meteorológica de calidad del aire astronómica de Granada Makers
+Estación meteorológica de calidad del aire astronómica de Alhambra Makers
 ===
 
 ![Logo Alhambra Makers](https://avatars3.githubusercontent.com/u/27811355?v=3&s=150  "Logo Alhambra Makers")
